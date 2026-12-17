@@ -1,0 +1,3 @@
+## This was a simple FAQ Accordion
+- it shows qtns asked and .....
+   take a look and tell me 
