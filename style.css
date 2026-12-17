@@ -58,3 +58,8 @@ summary::after {
 details[open] summary::after {
     transform: rotate(45deg);
 }
+summary:focus-visible {
+    outline: 3px solid #3b1500;
+    outline-offset: 3px;
+    border-radius: 3px;
+}
